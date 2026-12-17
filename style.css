@@ -52,3 +52,8 @@ main{max-width:1120px;margin:auto;padding:0 28px}
     object-position: center 25%;
     border-radius: 12px;
 }
+.hero .hero-copy h1 {
+    position: relative !important;
+    top: -25px !important;
+    transform: none !important;
+}
