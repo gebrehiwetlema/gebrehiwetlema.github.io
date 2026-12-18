@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Academic website of Gebrehiwet Gebrekrstos Lema, Postdoctoral Researcher at the University of Luxembourg.">
   <title>Gebrehiwet Gebrekrstos Lema</title>
-  <link rel="stylesheet" href="style.css?v=20261218">
+  <link rel="stylesheet" href="style.css?v=20261219">
 </head>
 
 <body>
@@ -15,7 +15,9 @@
   <nav aria-label="Main navigation">
     <a href="#home">Home</a>
     <a href="#research">Research</a>
+    <a href="#experiments">Experiments</a>
     <a href="#publications">Publications</a>
+    <a href="#contact">Contact</a>
     <a href="https://scholar.google.com/citations?user=EIW5KbgAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
     <a href="https://orcid.org/0000-0001-5703-1391" target="_blank" rel="noopener">ORCID</a>
   </nav>
@@ -23,10 +25,12 @@
 
 <main class="container">
 
-  <!-- Introduction -->
+  <!-- INTRODUCTION -->
   <section class="intro" id="home">
 
     <div class="intro-text">
+      <p class="eyebrow">ACADEMIC PROFILE</p>
+
       <h1>Gebrehiwet Gebrekrstos Lema</h1>
 
       <h2 class="position">Postdoctoral Researcher</h2>
@@ -63,15 +67,47 @@
       </div>
     </div>
 
-    <div class="intro-image">
-      <img src="profile.JPG" alt="Gebrehiwet Gebrekrstos Lema">
+    <!-- THREE RESEARCH THEMES BESIDE INTRODUCTION -->
+    <div class="intro-research">
+
+      <p class="eyebrow">RESEARCH INTERESTS</p>
+
+      <div class="intro-research-item">
+        <h3>Time-Modulated Antenna Arrays</h3>
+        <p>
+          Low-complexity antenna architectures, beamforming,
+          radiation-pattern control, and array optimization.
+        </p>
+      </div>
+
+      <div class="intro-research-item">
+        <h3>LEO Satellite Communications</h3>
+        <p>
+          Antenna engineering, beam management, and user-terminal
+          technologies for non-terrestrial networks.
+        </p>
+      </div>
+
+      <div class="intro-research-item">
+        <h3>5G/6G Wireless Systems</h3>
+        <p>
+          Open-source RAN experimentation, multi-user connectivity,
+          mobility, and terrestrial/non-terrestrial integration.
+        </p>
+      </div>
+
     </div>
+
+    <!-- PROFILE PHOTO -->
+    <figure class="intro-image">
+      <img src="profile.JPG" alt="Gebrehiwet Gebrekrstos Lema">
+    </figure>
 
   </section>
 
   <hr>
 
-  <!-- Research at a glance -->
+  <!-- RESEARCH AT A GLANCE -->
   <section class="section" id="research">
 
     <h2>Research at a Glance</h2>
@@ -120,63 +156,50 @@
     <h2>Research Areas</h2>
 
     <div class="research-area">
-
       <h3>1. Time-Modulated Antenna Arrays</h3>
-
       <p>
         Research on switch-based time-modulated antenna arrays,
         beamforming techniques, radiation-pattern control, and
         low-complexity antenna architectures.
       </p>
-
     </div>
 
     <hr>
 
     <div class="research-area">
-
       <h3>2. LEO Satellite User Terminals</h3>
-
       <p>
         Antenna engineering and beamforming approaches for
         low Earth orbit satellite user terminals, including
         non-terrestrial network applications.
       </p>
-
     </div>
 
     <hr>
 
     <div class="research-area">
-
       <h3>3. 5G and 6G Communication Systems</h3>
-
       <p>
         Terrestrial and non-terrestrial wireless networks,
         satellite communications, mobility, and handover.
       </p>
-
     </div>
 
     <hr>
 
     <div class="research-area">
-
       <h3>4. Open-Source RAN Experimentation</h3>
-
       <p>
         Experimental work involving OpenAirInterface (OAI),
         OCUDU, Open5GS, and RF simulation for 5G system evaluation.
       </p>
-
     </div>
 
   </section>
 
   <hr>
 
-
-  <!-- Current Research Themes -->
+  <!-- CURRENT RESEARCH THEMES -->
   <section class="section">
 
     <h2>Current Research Themes</h2>
@@ -189,26 +212,26 @@
 
     <ul>
       <li>
-        low-complexity and energy-efficient switch-based
-        time-modulated antenna arrays,
+        Low-complexity and energy-efficient switch-based
+        time-modulated antenna arrays.
       </li>
       <li>
-        beamforming, radiation-pattern control, and harmonic
-        characteristics of time-modulated arrays,
+        Beamforming, radiation-pattern control, and harmonic
+        characteristics of time-modulated arrays.
       </li>
       <li>
-        antenna-array optimization for LEO satellite user terminals,
+        Antenna-array optimization for LEO satellite user terminals.
       </li>
       <li>
-        make-before-break handover and beamforming optimization
-        for non-terrestrial networks,
+        Make-before-break handover and beamforming optimization
+        for non-terrestrial networks.
       </li>
       <li>
-        multi-user connectivity and performance evaluation
-        in 5G standalone systems,
+        Multi-user connectivity and performance evaluation
+        in 5G standalone systems.
       </li>
       <li>
-        and the integration of antenna-level design with
+        Integration of antenna-level design with
         end-to-end wireless-system evaluation.
       </li>
     </ul>
@@ -217,8 +240,8 @@
 
   <hr>
 
-  <!-- Experimental Research -->
-  <section class="section">
+  <!-- EXPERIMENTAL RESEARCH -->
+  <section class="section" id="experiments">
 
     <h2>Experimental Research</h2>
 
@@ -271,7 +294,7 @@
 
   <hr>
 
-  <!-- Research Perspectives -->
+  <!-- RESEARCH PERSPECTIVES -->
   <section class="section">
 
     <h2>Research Perspectives</h2>
@@ -303,8 +326,9 @@
 
   </section>
 
+  <hr>
 
-  <!-- Publications -->
+  <!-- PUBLICATIONS -->
   <section class="section" id="publications">
 
     <h2>Featured Publications</h2>
@@ -404,7 +428,7 @@
 
   <hr>
 
-  <!-- Contact -->
+  <!-- CONTACT -->
   <section class="section contact" id="contact">
 
     <h2>Contact</h2>
@@ -432,3 +456,4 @@
 
 </body>
 </html>
+```
