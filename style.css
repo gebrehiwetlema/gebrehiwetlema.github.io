@@ -1,7 +1,7 @@
-
+```css
 /* =========================================
-   Academic Website
-   Inspired by tedrosabdu.github.io
+   ACADEMIC WEBSITE
+   Clean academic layout
    ========================================= */
 
 * {
@@ -21,7 +21,7 @@ body {
   line-height: 1.7;
 }
 
-/* Links */
+/* LINKS */
 
 a {
   color: #17658a;
@@ -33,7 +33,7 @@ a:hover {
   text-decoration: underline;
 }
 
-/* Navigation */
+/* NAVIGATION */
 
 .site-header {
   width: 100%;
@@ -42,10 +42,9 @@ a:hover {
 }
 
 .site-header nav {
-  max-width: 1050px;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 15px 25px;
-
   display: flex;
   flex-wrap: wrap;
   gap: 12px 25px;
@@ -57,27 +56,33 @@ a:hover {
   font-weight: 500;
 }
 
-/* Main page width */
+/* MAIN PAGE */
 
 .container {
-  max-width: 1000px;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 30px 28px 50px;
 }
 
-/* Introduction */
+/* =========================================
+   INTRODUCTION: THREE-COLUMN LAYOUT
+   ========================================= */
 
 .intro {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 230px;
-  align-items: start;
-  gap: 45px;
+  grid-template-columns:
+    minmax(0, 1.05fr)
+    minmax(240px, 0.85fr)
+    minmax(320px, 390px);
 
-  padding-top: 40px;
-  padding-bottom: 35px;
+  align-items: center;
+  gap: 32px;
+  padding-top: 45px;
+  padding-bottom: 45px;
 }
 
-.intro-text {
+.intro-text,
+.intro-research {
   min-width: 0;
 }
 
@@ -106,8 +111,46 @@ h1 {
   margin-bottom: 16px;
 }
 
+/* RESEARCH THEMES BESIDE INTRODUCTION */
+
+.intro-research {
+  border-left: 1px solid #dddddd;
+  padding-left: 25px;
+}
+
+.eyebrow {
+  color: #777777;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 16px;
+}
+
+.intro-research-item {
+  margin-bottom: 21px;
+}
+
+.intro-research-item h3 {
+  color: #245c76;
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 0 0 6px;
+}
+
+.intro-research-item p {
+  color: #555555;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* PROFILE PHOTOGRAPH */
+
 .intro-image {
-  width: 230px;
+  width: 100%;
+  max-width: 390px;
+  margin: 0;
+  justify-self: end;
   text-align: center;
 }
 
@@ -115,12 +158,12 @@ h1 {
   display: block;
   width: 100%;
   height: auto;
-  max-height: 310px;
+  max-height: 580px;
   object-fit: contain;
-  border-radius: 3px;
+  border-radius: 5px;
 }
 
-/* Profile links */
+/* PROFILE LINKS */
 
 .profile-links {
   display: flex;
@@ -138,7 +181,9 @@ h1 {
   font-size: 15px;
 }
 
-/* Sections */
+/* =========================================
+   GENERAL SECTIONS
+   ========================================= */
 
 .section {
   padding-top: 28px;
@@ -166,7 +211,7 @@ p {
   margin-bottom: 16px;
 }
 
-/* Research overview */
+/* RESEARCH OVERVIEW */
 
 .research-overview {
   display: grid;
@@ -185,7 +230,7 @@ p {
   color: #555555;
 }
 
-/* Research areas */
+/* RESEARCH AREAS */
 
 .research-area {
   padding: 20px 0;
@@ -199,7 +244,7 @@ p {
   margin-bottom: 0;
 }
 
-/* Lists */
+/* LISTS */
 
 ul {
   padding-left: 25px;
@@ -210,7 +255,64 @@ li {
   margin-bottom: 8px;
 }
 
-/* Publications */
+/* =========================================
+   EXPERIMENTAL RESEARCH
+   LARGE EXPERIMENTAL PHOTOGRAPH
+   ========================================= */
+
+.experiment-layout {
+  display: grid;
+
+  /* More space allocated to the photograph */
+  grid-template-columns:
+    minmax(0, 0.8fr)
+    minmax(450px, 1.2fr);
+
+  align-items: start;
+  gap: 35px;
+  margin-top: 25px;
+}
+
+.experiment-text {
+  min-width: 0;
+}
+
+.experiment-text h3 {
+  color: #245c76;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.experiment-figure {
+  width: 100%;
+  max-width: 650px;
+  margin: 0;
+  justify-self: end;
+}
+
+.experiment-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+
+  /* Allow the full photograph to display */
+  max-height: none;
+
+  object-fit: contain;
+  border: 1px solid #e2e2e2;
+  border-radius: 5px;
+}
+
+.experiment-figure figcaption {
+  margin-top: 10px;
+  color: #777777;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* =========================================
+   PUBLICATIONS
+   ========================================= */
 
 .publication {
   padding: 20px 0;
@@ -231,7 +333,7 @@ li {
   font-weight: 700;
 }
 
-/* Dividers */
+/* DIVIDERS */
 
 hr {
   height: 0;
@@ -240,14 +342,14 @@ hr {
   border-top: 1px solid #dedede;
 }
 
-/* Contact */
+/* CONTACT */
 
 .contact {
   padding-top: 25px;
   padding-bottom: 20px;
 }
 
-/* Footer */
+/* FOOTER */
 
 footer {
   border-top: 1px solid #e5e5e5;
@@ -261,9 +363,48 @@ footer p {
   margin: 0;
 }
 
-/* Responsive layout */
+/* =========================================
+   TABLET RESPONSIVENESS
+   ========================================= */
+
+@media (max-width: 1050px) {
+
+  .intro {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .intro-text {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .intro-research {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .intro-image {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    max-width: 390px;
+  }
+
+  .experiment-layout {
+    grid-template-columns: minmax(0, 0.8fr) minmax(350px, 1.2fr);
+  }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+   ========================================= */
 
 @media (max-width: 700px) {
+
+  body {
+    font-size: 16px;
+  }
 
   .container {
     padding: 20px 20px 35px;
@@ -275,10 +416,39 @@ footer p {
     padding-top: 25px;
   }
 
+  .intro-text,
+  .intro-research,
   .intro-image {
-    width: 200px;
-    max-width: 100%;
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .intro-research {
+    border-left: none;
+    border-top: 1px solid #dddddd;
+    padding: 22px 0 0;
+  }
+
+  .intro-image {
+    width: 100%;
+    max-width: 390px;
+    justify-self: start;
     text-align: left;
+  }
+
+  .experiment-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .experiment-figure {
+    width: 100%;
+    max-width: 100%;
+    justify-self: start;
+  }
+
+  .experiment-figure img {
+    max-height: none;
   }
 
   h1 {
@@ -300,6 +470,8 @@ footer p {
   }
 }
 
+/* SMALL MOBILE */
+
 @media (max-width: 420px) {
 
   body {
@@ -314,251 +486,6 @@ footer p {
     flex-direction: column;
     gap: 8px;
   }
+
 }
-
-
-
-/* =========================================
-   Experimental Research Image
-   ========================================= */
-
-.experiment-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(260px, 360px);
-  align-items: start;
-  gap: 35px;
-  margin-top: 24px;
-}
-
-.experiment-text {
-  min-width: 0;
-}
-
-.experiment-figure {
-  margin: 5px 0 20px;
-  width: 100%;
-}
-
-.experiment-figure img {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: 360px;
-  object-fit: contain;
-  border: 1px solid #e2e2e2;
-  border-radius: 3px;
-}
-
-.experiment-figure figcaption {
-  margin-top: 9px;
-  color: #777;
-  font-size: 13px;
-  line-height: 1.5;
-}
-/* INTRODUCTION LAYOUT */
-.hero {
-  display: grid;
-  grid-template-columns: 1.05fr 0.9fr 320px;
-  align-items: center;
-  gap: 30px;
-  padding-top: 55px;
-  padding-bottom: 55px;
-}
-
-.hero-research {
-  border-left: 1px solid #ddd;
-  padding-left: 24px;
-}
-
-.hero-research-item {
-  margin-bottom: 22px;
-}
-
-.hero-research-item h3 {
-  font-size: 17px;
-  color: #245c76;
-  margin-bottom: 6px;
-}
-
-.hero-research-item p {
-  font-size: 14px;
-  line-height: 1.6;
-  color: #555;
-}
-
-.portrait {
-  width: 100%;
-  max-width: 320px;
-  margin: 0;
-  justify-self: end;
-}
-
-.portrait img {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: 500px;
-  object-fit: contain;
-  border-radius: 6px;
-}
-
-/* EXPERIMENTAL RESEARCH */
-.experiment-layout {
-  display: grid;
-  grid-template-columns: 1fr 400px;
-  gap: 35px;
-  align-items: start;
-  margin-top: 25px;
-}
-
-.experiment-figure {
-  margin: 0;
-  width: 100%;
-}
-
-.experiment-figure img {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: 440px;
-  object-fit: contain;
-  border: 1px solid #ddd;
-  border-radius: 5px;
-}
-
-.experiment-figure figcaption {
-  font-size: 13px;
-  color: #777;
-  margin-top: 9px;
-}
-
-.experiment-text h3 {
-  color: #245c76;
-  margin-top: 20px;
-}
-
-/* TABLET */
-@media (max-width: 950px) {
-  .hero {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .hero-copy {
-    grid-column: 1;
-  }
-
-  .hero-research {
-    grid-column: 1;
-  }
-
-  .portrait {
-    grid-column: 2;
-    grid-row: 1 / span 2;
-  }
-}
-
-/* MOBILE */
-@media (max-width: 650px) {
-  .hero,
-  .experiment-layout {
-    grid-template-columns: 1fr;
-  }
-
-  .hero-copy,
-  .hero-research,
-  .portrait {
-    grid-column: 1;
-    grid-row: auto;
-  }
-
-  .hero-research {
-    border-left: none;
-    border-top: 1px solid #ddd;
-    padding: 20px 0 0;
-  }
-
-  .portrait {
-    justify-self: start;
-    max-width: 350px;
-  }
-
-  .experiment-figure {
-    max-width: 480px;
-  }
-}
-.experiment-text h3 {
-  margin-top: 22px;
-  color: #245c76;
-}
-
-@media (max-width: 700px) {
-  .experiment-layout {
-    grid-template-columns: 1fr;
-    gap: 18px;
-  }
-
-  .experiment-figure {
-    max-width: 450px;
-  }
-}
-
-
-/* =========================================
-   LARGER PROFILE AND EXPERIMENTAL FIGURES
-   ========================================= */
-
-/* Larger profile photograph */
-.intro {
-  grid-template-columns: minmax(0, 1.05fr) minmax(220px, 0.85fr) minmax(300px, 370px);
-}
-
-.intro-image {
-  max-width: 370px;
-}
-
-.intro-image img {
-  max-height: 560px;
-}
-
-/* Much larger experimental photograph */
-.experiment-layout {
-  grid-template-columns: minmax(0, 0.85fr) minmax(380px, 540px);
-  gap: 35px;
-}
-
-.experiment-figure {
-  max-width: 540px;
-}
-
-.experiment-figure img {
-  width: 100%;
-  max-height: 600px;
-  object-fit: contain;
-}
-
-/* Tablet adjustments */
-@media (max-width: 1000px) {
-  .intro {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-/* Mobile adjustments */
-@media (max-width: 650px) {
-  .intro,
-  .experiment-layout {
-    grid-template-columns: 1fr;
-  }
-
-  .intro-image {
-    max-width: 390px;
-  }
-
-  .experiment-figure {
-    max-width: 100%;
-  }
-
-  .experiment-figure img {
-    max-height: none;
-  }
-}
+```
