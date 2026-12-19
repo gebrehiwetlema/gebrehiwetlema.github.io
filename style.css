@@ -262,14 +262,12 @@ li {
 
 .experiment-layout {
   display: grid;
-
-  /* More space allocated to the photograph */
   grid-template-columns:
-    minmax(0, 0.8fr)
-    minmax(450px, 1.2fr);
+    minmax(0, 0.6fr)
+    minmax(550px, 1.4fr);
 
   align-items: start;
-  gap: 35px;
+  gap: 25px;
   margin-top: 25px;
 }
 
@@ -285,9 +283,9 @@ li {
 
 .experiment-figure {
   width: 100%;
-  max-width: 650px;
+  max-width: 900px;
   margin: 0;
-  justify-self: end;
+  justify-self: stretch;
 }
 
 .experiment-figure img {
