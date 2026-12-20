@@ -504,14 +504,22 @@ footer p {
   line-height: 1.3;
 }
 
-/* Compact spacing ONLY in Research Areas */
+
+/* Fix excessive spacing between Research Areas */
+#research-areas {
+    display: block !important;
+    row-gap: 0 !important;
+    gap: 0 !important;
+}
+
 #research-areas .research-area {
-    margin: 0 0 8px 0 !important;
+    display: block !important;
+    margin: 0 0 12px 0 !important;
     padding: 0 !important;
 }
 
 #research-areas .research-area h3 {
-    margin: 0 0 3px 0 !important;
+    margin: 0 0 2px 0 !important;
     padding: 0 !important;
     line-height: 1.25 !important;
 }
@@ -521,3 +529,4 @@ footer p {
     padding: 0 !important;
     line-height: 1.4 !important;
 }
+
