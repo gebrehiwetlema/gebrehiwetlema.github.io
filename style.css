@@ -551,24 +551,33 @@ footer p {
   font-size: 14px;
 }
 
-
 /* SIDE-BY-SIDE AWARD PHOTOS */
 
 .award-gallery {
   display: flex;
+  flex-direction: row;
   align-items: flex-start;
   gap: 20px;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+  width: 100%;
 }
 
 .award-figure {
-  width: 400px;
-  max-width: 100%;
+  flex: 0 1 400px;
+  min-width: 0;
   margin: 20px 0;
 }
 
 .award-figure img {
+  display: block;
   width: 100%;
   height: auto;
-  display: block;
+  border: 1px solid #e2e2e2;
+  border-radius: 5px;
+}
+
+/* Make the second photo smaller */
+
+.award-figure:nth-child(2) {
+  flex: 0 1 280px;
 }
