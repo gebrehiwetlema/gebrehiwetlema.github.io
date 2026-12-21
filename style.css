@@ -597,7 +597,7 @@ grid-template-columns: 400px 75px;
 
 #awards .award-figure:last-child {
   width: 75px !important;
-  flex: 0 0 100px;
+  flex: 0 0 75px;
 }
 
 #awards .award-figure img {
