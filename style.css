@@ -596,7 +596,7 @@ footer p {
 }
 
 #awards .award-gallery img:last-child {
-  width: 220px !important;
+  width: 100px !important;
   height: auto;
 }
 
