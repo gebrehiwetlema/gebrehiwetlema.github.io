@@ -555,7 +555,7 @@ footer p {
 
 #awards .award-gallery {
   display: grid !important;
-  grid-template-columns: 400px 240px;
+grid-template-columns: 400px 100px;
   gap: 20px;
   align-items: start;
   justify-content: start;
