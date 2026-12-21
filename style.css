@@ -551,33 +551,33 @@ footer p {
   font-size: 14px;
 }
 
-/* SIDE-BY-SIDE AWARD PHOTOS */
+/* AWARD IMAGE GALLERY */
 
-.award-gallery {
-  display: flex;
-  flex-direction: row;
-  align-items: flex-start;
+#awards .award-gallery {
+  display: grid !important;
+  grid-template-columns: 400px 240px;
   gap: 20px;
-  flex-wrap: nowrap;
-  width: 100%;
+  align-items: start;
+  justify-content: start;
 }
 
-.award-figure {
-  flex: 0 1 400px;
+#awards .award-figure {
+  width: auto !important;
+  max-width: none !important;
   min-width: 0;
-  margin: 20px 0;
+  margin: 0;
 }
 
-.award-figure img {
+#awards .award-figure img {
   display: block;
-  width: 100%;
+  width: 100% !important;
   height: auto;
-  border: 1px solid #e2e2e2;
   border-radius: 5px;
 }
 
-/* Make the second photo smaller */
-
-.award-figure:nth-child(2) {
-  flex: 0 1 280px;
+@media (max-width: 700px) {
+  #awards .award-gallery {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.6fr);
+    gap: 12px;
+  }
 }
