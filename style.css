@@ -530,3 +530,23 @@ footer p {
     line-height: 1.4 !important;
 }
 
+/* AWARDS AND RECOGNITION */
+
+.award-figure {
+  max-width: 650px;
+  margin: 20px 0;
+}
+
+.award-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #e2e2e2;
+  border-radius: 5px;
+}
+
+.award-figure figcaption {
+  margin-top: 10px;
+  color: #777;
+  font-size: 14px;
+}
