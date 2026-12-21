@@ -596,8 +596,8 @@ grid-template-columns: 400px 75px;
 }
 
 #awards .award-figure:last-child {
-  width: 75px !important;
-  flex: 0 0 75px;
+  width: 50px !important;
+  flex: 0 0 50px;
 }
 
 #awards .award-figure img {
@@ -607,6 +607,10 @@ grid-template-columns: 400px 75px;
 }
 
 @media (max-width: 700px) {
+  #awards .award-gallery {
+    gap: 12px;
+  }
+
   #awards .award-figure:first-child {
     width: 60% !important;
     flex: 0 1 60%;
