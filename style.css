@@ -550,3 +550,25 @@ footer p {
   color: #777;
   font-size: 14px;
 }
+
+
+/* SIDE-BY-SIDE AWARD PHOTOS */
+
+.award-gallery {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.award-figure {
+  width: 400px;
+  max-width: 100%;
+  margin: 20px 0;
+}
+
+.award-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
