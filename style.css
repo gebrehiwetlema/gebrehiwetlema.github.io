@@ -551,73 +551,42 @@ footer p {
   font-size: 14px;
 }
 
-/* AWARD IMAGE GALLERY */
+/* AWARDS AND RECOGNITION */
+.award-figure {
+  margin: 0;
+}
 
+.award-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #e2e2e2;
+  border-radius: 5px;
+}
+
+/* AWARD IMAGE GALLERY */
 #awards .award-gallery {
-  display: grid !important;
-grid-template-columns: 400px 75px;
+  display: grid;
+  grid-template-columns: 400px 50px;
   gap: 20px;
   align-items: start;
   justify-content: start;
 }
 
 #awards .award-figure {
-  width: auto !important;
-  max-width: none !important;
+  width: auto;
+  max-width: none;
   min-width: 0;
-  margin: 0;
 }
 
 #awards .award-figure img {
-  display: block;
-  width: 100% !important;
-  height: auto;
-  border-radius: 5px;
-}
-
-@media (max-width: 700px) {
-  #awards .award-gallery {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 0.6fr);
-    gap: 12px;
-  }
-}
-
-
-/* AWARD GALLERY */
-#awards .award-gallery {
-  display: flex !important;
-  align-items: flex-start;
-  gap: 20px;
-}
-
-#awards .award-figure:first-child {
-  width: 400px !important;
-  flex: 0 0 400px;
-}
-
-#awards .award-figure:last-child {
-  width: 50px !important;
-  flex: 0 0 50px;
-}
-
-#awards .award-figure img {
-  display: block;
-  width: 100% !important;
+  width: 100%;
   height: auto;
 }
 
 @media (max-width: 700px) {
   #awards .award-gallery {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 0.375fr);
     gap: 12px;
-  }
-
-  #awards .award-figure:first-child {
-    width: 60% !important;
-    flex: 0 1 60%;
-  }
-
-  #awards .award-figure:last-child {
-    width: 25% !important;
-    flex: 0 1 25%;
   }
 }
