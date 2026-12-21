@@ -566,27 +566,29 @@ footer p {
 
 /* AWARD IMAGE GALLERY */
 #awards .award-gallery {
-  display: grid;
-  grid-template-columns: 400px 50px;
+  display: grid !important;
+  grid-template-columns: 400px 50px !important;
   gap: 20px;
   align-items: start;
   justify-content: start;
 }
 
 #awards .award-figure {
-  width: auto;
-  max-width: none;
+  width: auto !important;
+  max-width: none !important;
   min-width: 0;
+  margin: 0;
 }
 
 #awards .award-figure img {
-  width: 100%;
+  display: block;
+  width: 100% !important;
   height: auto;
 }
 
 @media (max-width: 700px) {
   #awards .award-gallery {
-    grid-template-columns: minmax(0, 3fr) minmax(0, 0.375fr);
+    grid-template-columns: minmax(0, 3fr) minmax(0, 0.375fr) !important;
     gap: 12px;
   }
 }
