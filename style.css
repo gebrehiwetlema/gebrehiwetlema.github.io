@@ -612,6 +612,9 @@ footer p {
   height: 340px;
   object-fit: cover;
 }
+.gallery-item.small img {
+  height: 200px;
+}
 .gallery-item figcaption {
   padding: 0.8rem 0.9rem;
   font-size: 0.9rem;
