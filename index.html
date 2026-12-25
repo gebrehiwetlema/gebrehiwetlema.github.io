@@ -422,6 +422,19 @@
 </ol>
 
 <p>Full list (30+) on <a href="https://scholar.google.com/citations?user=EIW5KbgAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
+
+  <script>
+  function toggleSections() {
+    var pub = document.getElementById('publications-list');
+    var gal = document.getElementById('gallery');
+
+    if (pub) pub.style.display = (location.hash === '#research') ? 'block' : 'none';
+    if (gal) gal.style.display = (location.hash === '#gallery') ? 'block' : 'none';
+  }
+
+  window.addEventListener('DOMContentLoaded', toggleSections);
+  window.addEventListener('hashchange', toggleSections);
+</script>
 </body>
 </html>
 ```
