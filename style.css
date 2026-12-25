@@ -623,5 +623,5 @@ footer p {
   color: #333;
 }
 .gallery-item.zoom img {
-  transform: scale(1.15);
+  transform: scale(1.25);
 }
