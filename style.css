@@ -622,3 +622,6 @@ footer p {
   line-height: 1.4;
   color: #333;
 }
+.gallery-item.zoom img {
+  transform: scale(1.15);
+}
